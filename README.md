@@ -1,6 +1,6 @@
 ## Hi, I'm Keerthi 👋
 
-Aspiring Data Analyst with hands-on experience in Python, SQL, Power BI, and Machine Learning.  
+Aspiring Data scientist with hands-on experience in Python, SQL, Power BI, and Machine Learning.  
 Actively seeking entry-level Data Analyst / Junior Data Scientist opportunities.
 
 ### 🔧 Skills
@@ -14,8 +14,7 @@ Actively seeking entry-level Data Analyst / Junior Data Scientist opportunities.
 -Heart Disease Prediction 
 -Tax & Salary Prediction 
 -Vaccination Prediction 
--Spare Parts Forecasting 
--Employee Performance Prediction.
+-Spare Parts Forecasting
 
 ### 📫 Contact
 - Email: keerthigowdaa07@gmail.com
