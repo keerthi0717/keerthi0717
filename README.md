@@ -1,4 +1,25 @@
-## Hi there 👋
+## Hi, I'm Keerthi 👋
+
+Aspiring Data Analyst with hands-on experience in Python, SQL, Power BI, and Machine Learning.  
+Actively seeking entry-level Data Analyst / Junior Data Scientist opportunities.
+
+### 🔧 Skills
+- Python (Pandas, NumPy, Matplotlib)
+- SQL
+- Power BI
+- Machine Learning (Scikit-learn)
+
+### 📊 Projects
+-Customer Transaction Prediction 
+-Heart Disease Prediction 
+-Tax & Salary Prediction 
+-Vaccination Prediction 
+-Spare Parts Forecasting 
+-Employee Performance Prediction.
+
+### 📫 Contact
+- Email: keerthigowdaa07@gmail.com
+- LinkedIn: https://www.linkedin.com/in/your-link
 
 <!--
 **keerthi0717/keerthi0717** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
